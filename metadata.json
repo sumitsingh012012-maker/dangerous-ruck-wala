@@ -1,0 +1,6 @@
+{
+  "name": "Dangerous Truck India",
+  "description": "A 3D heavy cargo truck driving and delivery adventure across India's jungles, mountains, rivers, and highways by Sumit Kumar Singh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

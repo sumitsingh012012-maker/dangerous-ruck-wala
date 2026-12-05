@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Dangerous Truck India</string>
+    <string name="game_title_full">DANGEROUS TRUCK JOURNEY – INDIA</string>
+    <string name="developer_credit">Developed by Sumit Kumar Singh</string>
+    <string name="tagline">Heavy Cargo • Monsoon Ghats • Himalayan Passes</string>
+    <string name="btn_career_missions">Career Missions</string>
+    <string name="btn_open_world">Open-World Free Drive</string>
+    <string name="btn_garage">Truck Garage &amp; Upgrades</string>
+    <string name="btn_settings">Settings &amp; Controls</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_load_cargo">Go to Cargo Warehouse</string>
+    <string name="btn_start_journey">Start Delivery Journey</string>
+    <string name="hud_speed_unit">KM/H</string>
+    <string name="hud_fuel">FUEL</string>
+    <string name="hud_damage">TRUCK</string>
+    <string name="hud_cargo">CARGO</string>
+    <string name="hud_brakes">BRAKE TEMP</string>
+    <string name="hud_pause">Pause</string>
+    <string name="hud_resume">Resume Journey</string>
+    <string name="hud_restart">Restart Route</string>
+    <string name="hud_exit_menu">Exit to Warehouse</string>
+</resources>
